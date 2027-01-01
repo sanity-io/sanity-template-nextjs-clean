@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@sanity/assist": "^6.0.7",
-    "@sanity/icons": "^3.7.4",
+    "@sanity/icons": "^4.1.0",
     "@sanity/vision": "^5.31.1",
     "date-fns": "^4.4.0",
     "pluralize-esm": "^9.0.5",
